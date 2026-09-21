@@ -2772,8 +2772,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    68,
-                    158
+                    -36,
+                    42
                 ]
             }
         },
@@ -13103,6 +13103,28 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
+                    -3,
+                    58
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Sardines",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-fisher",
+                    "shape-circle"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
                     -2,
                     72
                 ]
@@ -14119,6 +14141,221 @@
                 "coordinates": [
                     32,
                     158
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Coralina Flannt",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-shop",
+                    "theme-fisher"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -33,
+                    49
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Sir Rainly-Trowel",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-fisher"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -42,
+                    53
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Bryan Emmerson",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-fisher"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -36,
+                    44
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Franck Saltwart",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-obstacle",
+                    "theme-fisher"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -41,
+                    51
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Survivor",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -23,
+                    46
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Survivor",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -26,
+                    44.5
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Survivor",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -23,
+                    50
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Survivor",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -21,
+                    51.5
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Survivor",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -19.5,
+                    51
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Stool",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-obstacle",
+                    "shape-circle"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -27,
+                    46
                 ]
             }
         }

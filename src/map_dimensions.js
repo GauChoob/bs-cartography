@@ -21,7 +21,7 @@ const border_up = config.hopeport_portal_stone_coord_y - hopeport_portal_stone_y
 const border_right = border_left + map_width
 const border_down = border_up + map_height
 
-const size_ratio = 2*config.tile_width/config.image_tile_dimensions // TODO - this equation works for the current image zoom, but I'm not sure why we need to multiply by 2... if ever the coordinate system breaks, this might be the culprit
+const size_ratio = config.tile_width / config.image_tile_dimensions // this equation works for the 8 image zoom
 
 // Automatically translate the map so that the Hopeport Portal Stone is set to the desired coordinate in the config
 // Also flip the y axis
