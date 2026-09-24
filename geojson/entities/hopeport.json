@@ -14358,6 +14358,28 @@
                     46
                 ]
             }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Charlie",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-shop",
+                    "theme-chef"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    96,
+                    157.75
+                ]
+            }
         }
     ]
 }
