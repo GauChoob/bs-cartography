@@ -17,8 +17,8 @@ const max_native_zoom = 8
 
 /* Map Properties */
 // Desired map coordinate of the Hopeport Portal Stone
-const hopeport_portal_stone_coord_x = 94
-const hopeport_portal_stone_coord_y = 71
+const hopeport_portal_stone_coord_x = -8
+const hopeport_portal_stone_coord_y = 1
 // Tile layer url
 const basemap_url = `https://brightershoreswiki.org/images/Brighter_Shores_World_Map_Tile_{z}_{y}_{x}.png?${cache_buster}`
 const basemap_error_url = `https://brightershoreswiki.org/images/Brighter_Shores_World_Map_Tile_blank.png?${cache_buster}`

@@ -18,8 +18,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    338,
-                    120
+                    236,
+                    50
                 ]
             }
         },
@@ -40,8 +40,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    339,
-                    120
+                    237,
+                    50
                 ]
             }
         },
@@ -62,8 +62,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    340,
-                    122
+                    238,
+                    52
                 ]
             }
         },
@@ -83,8 +83,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    348,
-                    119
+                    246,
+                    49
                 ]
             }
         },
@@ -104,8 +104,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    361,
-                    123
+                    259,
+                    53
                 ]
             }
         },
@@ -125,8 +125,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    362,
-                    112
+                    260,
+                    42
                 ]
             }
         },
@@ -147,8 +147,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    357,
-                    131
+                    255,
+                    61
                 ]
             }
         },
@@ -169,8 +169,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    364,
-                    130
+                    262,
+                    60
                 ]
             }
         },
@@ -191,8 +191,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    361,
-                    132
+                    259,
+                    62
                 ]
             }
         },
@@ -213,8 +213,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    366,
-                    131
+                    264,
+                    61
                 ]
             }
         },
@@ -235,8 +235,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    371,
-                    131
+                    269,
+                    61
                 ]
             }
         },
@@ -257,8 +257,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    375,
-                    131
+                    273,
+                    61
                 ]
             }
         },
@@ -279,8 +279,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    380,
-                    129
+                    278,
+                    59
                 ]
             }
         },
@@ -301,8 +301,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    380,
-                    132
+                    278,
+                    62
                 ]
             }
         },
@@ -323,8 +323,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    390,
-                    124
+                    288,
+                    54
                 ]
             }
         },
@@ -344,8 +344,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    395,
-                    131
+                    293,
+                    61
                 ]
             }
         },
@@ -366,8 +366,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    404,
-                    98
+                    302,
+                    28
                 ]
             }
         },
@@ -388,8 +388,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    404,
-                    102
+                    302,
+                    32
                 ]
             }
         },
@@ -410,8 +410,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    402,
-                    100
+                    300,
+                    30
                 ]
             }
         },
@@ -432,8 +432,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    406,
-                    100
+                    304,
+                    30
                 ]
             }
         },
@@ -454,8 +454,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    392,
-                    80
+                    290,
+                    10
                 ]
             }
         },
@@ -475,8 +475,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    392,
-                    81
+                    290,
+                    11
                 ]
             }
         },
@@ -496,8 +496,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    392,
-                    82
+                    290,
+                    12
                 ]
             }
         },
@@ -517,8 +517,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    393,
-                    81
+                    291,
+                    11
                 ]
             }
         },
@@ -538,8 +538,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    388,
-                    83
+                    286,
+                    13
                 ]
             }
         },
@@ -559,8 +559,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    387,
-                    82
+                    285,
+                    12
                 ]
             }
         },
@@ -580,8 +580,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    387,
-                    84
+                    285,
+                    14
                 ]
             }
         },
@@ -601,8 +601,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    408,
-                    62
+                    306,
+                    -8
                 ]
             }
         },
@@ -622,8 +622,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    411,
-                    77
+                    309,
+                    7
                 ]
             }
         },
@@ -643,8 +643,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    409,
-                    55
+                    307,
+                    -15
                 ]
             }
         },
@@ -665,8 +665,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    408,
-                    53
+                    306,
+                    -17
                 ]
             }
         },
@@ -686,8 +686,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    409,
-                    50
+                    307,
+                    -20
                 ]
             }
         },
@@ -708,8 +708,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    408,
-                    49
+                    306,
+                    -21
                 ]
             }
         },
@@ -730,8 +730,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    406,
-                    49
+                    304,
+                    -21
                 ]
             }
         },
@@ -751,8 +751,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    404,
-                    48
+                    302,
+                    -22
                 ]
             }
         },
@@ -772,8 +772,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    413,
-                    113
+                    311,
+                    43
                 ]
             }
         },
@@ -793,8 +793,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    427,
-                    118
+                    325,
+                    48
                 ]
             }
         },
@@ -815,8 +815,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    423,
-                    105
+                    321,
+                    35
                 ]
             }
         },
@@ -837,8 +837,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    433,
-                    103
+                    331,
+                    33
                 ]
             }
         },
@@ -858,8 +858,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    449,
-                    61
+                    347,
+                    -9
                 ]
             }
         },
@@ -880,8 +880,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    438,
-                    98
+                    336,
+                    28
                 ]
             }
         },
@@ -902,8 +902,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    436,
-                    90
+                    334,
+                    20
                 ]
             }
         },
@@ -924,8 +924,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    438,
-                    92
+                    336,
+                    22
                 ]
             }
         },
@@ -946,8 +946,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    432,
-                    91
+                    330,
+                    21
                 ]
             }
         },
@@ -968,8 +968,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    425,
-                    95
+                    323,
+                    25
                 ]
             }
         },
@@ -990,8 +990,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    433,
-                    95
+                    331,
+                    25
                 ]
             }
         },
@@ -1011,8 +1011,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    421,
-                    91
+                    319,
+                    21
                 ]
             }
         },
@@ -1032,8 +1032,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    422,
-                    91
+                    320,
+                    21
                 ]
             }
         },
@@ -1053,8 +1053,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    421,
-                    96
+                    319,
+                    26
                 ]
             }
         },
@@ -1074,8 +1074,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    422,
-                    96
+                    320,
+                    26
                 ]
             }
         },
@@ -1095,8 +1095,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    429,
-                    106
+                    327,
+                    36
                 ]
             }
         },
@@ -1116,8 +1116,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    424,
-                    83
+                    322,
+                    13
                 ]
             }
         },
@@ -1137,8 +1137,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    423,
-                    82
+                    321,
+                    12
                 ]
             }
         },
@@ -1158,8 +1158,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    427,
-                    77
+                    325,
+                    7
                 ]
             }
         },
@@ -1179,8 +1179,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    437,
-                    69
+                    335,
+                    -1
                 ]
             }
         },
@@ -1200,8 +1200,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    451,
-                    88
+                    349,
+                    18
                 ]
             }
         },
@@ -1221,8 +1221,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    447,
-                    92
+                    345,
+                    22
                 ]
             }
         },
@@ -1242,8 +1242,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    447,
-                    90
+                    345,
+                    20
                 ]
             }
         },
@@ -1263,8 +1263,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    451,
-                    93
+                    349,
+                    23
                 ]
             }
         },
@@ -1284,8 +1284,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    454,
-                    91
+                    352,
+                    21
                 ]
             }
         },
@@ -1305,8 +1305,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    457,
-                    90
+                    355,
+                    20
                 ]
             }
         },
@@ -1326,8 +1326,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    454,
-                    87
+                    352,
+                    17
                 ]
             }
         },
@@ -1348,8 +1348,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    460,
-                    85
+                    358,
+                    15
                 ]
             }
         },
@@ -1370,8 +1370,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    466,
-                    83
+                    364,
+                    13
                 ]
             }
         },
@@ -1392,8 +1392,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    468,
-                    85
+                    366,
+                    15
                 ]
             }
         },
@@ -1414,8 +1414,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    464,
-                    85
+                    362,
+                    15
                 ]
             }
         },
@@ -1436,8 +1436,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    478,
-                    85
+                    376,
+                    15
                 ]
             }
         },
@@ -1458,8 +1458,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    480,
-                    85
+                    378,
+                    15
                 ]
             }
         },
@@ -1480,8 +1480,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    482,
-                    84
+                    380,
+                    14
                 ]
             }
         },
@@ -1502,8 +1502,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    481,
-                    82
+                    379,
+                    12
                 ]
             }
         },
@@ -1523,8 +1523,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    475,
-                    78
+                    373,
+                    8
                 ]
             }
         },
@@ -1544,8 +1544,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    462,
-                    78
+                    360,
+                    8
                 ]
             }
         },
@@ -1566,8 +1566,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    451,
-                    50
+                    349,
+                    -20
                 ]
             }
         },
@@ -1588,8 +1588,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    447,
-                    50
+                    345,
+                    -20
                 ]
             }
         },
@@ -1610,8 +1610,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    447,
-                    54
+                    345,
+                    -16
                 ]
             }
         },
@@ -1632,8 +1632,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    449,
-                    52
+                    347,
+                    -18
                 ]
             }
         },
@@ -1654,8 +1654,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    436,
-                    55
+                    334,
+                    -15
                 ]
             }
         },
@@ -1676,8 +1676,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    441,
-                    51
+                    339,
+                    -19
                 ]
             }
         },
@@ -1698,8 +1698,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    438,
-                    53
+                    336,
+                    -17
                 ]
             }
         },
@@ -1720,8 +1720,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    436,
-                    50
+                    334,
+                    -20
                 ]
             }
         },
@@ -1742,8 +1742,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    429,
-                    58
+                    327,
+                    -12
                 ]
             }
         },
@@ -1764,8 +1764,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    431,
-                    55
+                    329,
+                    -15
                 ]
             }
         },
@@ -1786,8 +1786,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    428,
-                    52
+                    326,
+                    -18
                 ]
             }
         },
@@ -1808,8 +1808,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    429,
-                    49
+                    327,
+                    -21
                 ]
             }
         },
@@ -1830,8 +1830,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    433,
-                    44
+                    331,
+                    -26
                 ]
             }
         },
@@ -1852,8 +1852,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    428,
-                    40
+                    326,
+                    -30
                 ]
             }
         },
@@ -1874,8 +1874,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    427,
-                    44
+                    325,
+                    -26
                 ]
             }
         },
@@ -1896,8 +1896,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    433,
-                    39
+                    331,
+                    -31
                 ]
             }
         },
@@ -1918,8 +1918,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    457,
-                    54
+                    355,
+                    -16
                 ]
             }
         },
@@ -1940,8 +1940,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    462,
-                    55
+                    360,
+                    -15
                 ]
             }
         },
@@ -1962,8 +1962,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    460,
-                    50
+                    358,
+                    -20
                 ]
             }
         },
@@ -1984,8 +1984,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    459,
-                    48
+                    357,
+                    -22
                 ]
             }
         },
@@ -2006,8 +2006,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    458,
-                    37
+                    356,
+                    -33
                 ]
             }
         },
@@ -2028,8 +2028,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    458,
-                    41
+                    356,
+                    -29
                 ]
             }
         },
@@ -2050,8 +2050,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    465,
-                    37
+                    363,
+                    -33
                 ]
             }
         },
@@ -2072,8 +2072,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    465,
-                    43
+                    363,
+                    -27
                 ]
             }
         },
@@ -2094,8 +2094,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    463,
-                    32
+                    361,
+                    -38
                 ]
             }
         },
@@ -2116,8 +2116,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    469,
-                    31
+                    367,
+                    -39
                 ]
             }
         },
@@ -2137,8 +2137,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    421,
-                    128
+                    319,
+                    58
                 ]
             }
         },
@@ -2158,8 +2158,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    439,
-                    123
+                    337,
+                    53
                 ]
             }
         },
@@ -2179,8 +2179,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    429,
-                    133
+                    327,
+                    63
                 ]
             }
         },
@@ -2201,8 +2201,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    441,
-                    137
+                    339,
+                    67
                 ]
             }
         },
@@ -2223,8 +2223,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    438,
-                    142
+                    336,
+                    72
                 ]
             }
         },
@@ -2245,8 +2245,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    441,
-                    142
+                    339,
+                    72
                 ]
             }
         },
@@ -2267,8 +2267,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    438,
-                    138
+                    336,
+                    68
                 ]
             }
         },
@@ -2289,8 +2289,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    432,
-                    140
+                    330,
+                    70
                 ]
             }
         },
@@ -2311,8 +2311,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    424,
-                    141
+                    322,
+                    71
                 ]
             }
         },
@@ -2332,8 +2332,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    423,
-                    141
+                    321,
+                    71
                 ]
             }
         },
@@ -2354,8 +2354,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    442,
-                    149
+                    340,
+                    79
                 ]
             }
         },
@@ -2376,8 +2376,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    439,
-                    146
+                    337,
+                    76
                 ]
             }
         },
@@ -2398,8 +2398,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    439,
-                    150
+                    337,
+                    80
                 ]
             }
         },
@@ -2420,8 +2420,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    436,
-                    147
+                    334,
+                    77
                 ]
             }
         },
@@ -2441,8 +2441,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    458,
-                    150
+                    356,
+                    80
                 ]
             }
         },
@@ -2462,8 +2462,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    458,
-                    155
+                    356,
+                    85
                 ]
             }
         },
@@ -2483,8 +2483,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    455,
-                    141
+                    353,
+                    71
                 ]
             }
         },
@@ -2504,8 +2504,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    480,
-                    146
+                    378,
+                    76
                 ]
             }
         },
@@ -2525,8 +2525,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    484,
-                    146
+                    382,
+                    76
                 ]
             }
         },
@@ -2547,8 +2547,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    478,
-                    153
+                    376,
+                    83
                 ]
             }
         },
@@ -2569,8 +2569,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    478,
-                    155
+                    376,
+                    85
                 ]
             }
         },
@@ -2591,8 +2591,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    477,
-                    156
+                    375,
+                    86
                 ]
             }
         },
@@ -2613,8 +2613,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    476,
-                    156
+                    374,
+                    86
                 ]
             }
         },
@@ -2635,8 +2635,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    475,
-                    155
+                    373,
+                    85
                 ]
             }
         },
@@ -2657,8 +2657,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    485,
-                    152
+                    383,
+                    82
                 ]
             }
         },
@@ -2679,8 +2679,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    486,
-                    154
+                    384,
+                    84
                 ]
             }
         },
@@ -2701,8 +2701,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    485,
-                    155
+                    383,
+                    85
                 ]
             }
         },
@@ -2723,8 +2723,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    486,
-                    155
+                    384,
+                    85
                 ]
             }
         },
@@ -2745,8 +2745,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    486,
-                    152
+                    384,
+                    82
                 ]
             }
         },
@@ -2766,8 +2766,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    487,
-                    162
+                    385,
+                    92
                 ]
             }
         },
@@ -2787,8 +2787,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    483,
-                    167
+                    381,
+                    97
                 ]
             }
         },
@@ -2808,8 +2808,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    478,
-                    167
+                    376,
+                    97
                 ]
             }
         },
@@ -2829,8 +2829,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    471,
-                    166
+                    369,
+                    96
                 ]
             }
         },
@@ -2851,8 +2851,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    468,
-                    167
+                    366,
+                    97
                 ]
             }
         },
@@ -2873,8 +2873,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    498,
-                    166
+                    396,
+                    96
                 ]
             }
         },
@@ -2895,8 +2895,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    504,
-                    161
+                    402,
+                    91
                 ]
             }
         },
@@ -2916,8 +2916,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    490,
-                    182
+                    388,
+                    112
                 ]
             }
         },
@@ -2937,8 +2937,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    498,
-                    148
+                    396,
+                    78
                 ]
             }
         },
@@ -2958,8 +2958,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    516,
-                    163
+                    414,
+                    93
                 ]
             }
         },
@@ -2980,8 +2980,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    522,
-                    173
+                    420,
+                    103
                 ]
             }
         },
@@ -3002,8 +3002,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    526,
-                    178
+                    424,
+                    108
                 ]
             }
         },
@@ -3024,8 +3024,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    525,
-                    174
+                    423,
+                    104
                 ]
             }
         },
@@ -3046,8 +3046,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    525,
-                    180
+                    423,
+                    110
                 ]
             }
         },
@@ -3068,8 +3068,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    526,
-                    181
+                    424,
+                    111
                 ]
             }
         },
@@ -3090,8 +3090,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    528,
-                    183
+                    426,
+                    113
                 ]
             }
         },
@@ -3112,8 +3112,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    528,
-                    191
+                    426,
+                    121
                 ]
             }
         },
@@ -3134,8 +3134,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    530,
-                    189
+                    428,
+                    119
                 ]
             }
         },
@@ -3156,8 +3156,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    526,
-                    190
+                    424,
+                    120
                 ]
             }
         },
@@ -3178,8 +3178,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    527,
-                    187
+                    425,
+                    117
                 ]
             }
         },
@@ -3200,8 +3200,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    526,
-                    167
+                    424,
+                    97
                 ]
             }
         },
@@ -3222,8 +3222,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    526,
-                    168
+                    424,
+                    98
                 ]
             }
         },
@@ -3244,8 +3244,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    528,
-                    168
+                    426,
+                    98
                 ]
             }
         },
@@ -3265,8 +3265,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    528,
-                    166
+                    426,
+                    96
                 ]
             }
         },
@@ -3286,8 +3286,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    528,
-                    163
+                    426,
+                    93
                 ]
             }
         },
@@ -3307,8 +3307,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    530,
-                    168
+                    428,
+                    98
                 ]
             }
         },
@@ -3328,8 +3328,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    530,
-                    161
+                    428,
+                    91
                 ]
             }
         },
@@ -3349,8 +3349,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    534,
-                    167
+                    432,
+                    97
                 ]
             }
         },
@@ -3370,8 +3370,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    534,
-                    161
+                    432,
+                    91
                 ]
             }
         },
@@ -3391,8 +3391,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    536,
-                    167
+                    434,
+                    97
                 ]
             }
         },
@@ -3412,8 +3412,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    536,
-                    161
+                    434,
+                    91
                 ]
             }
         },
@@ -3433,8 +3433,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    539,
-                    161
+                    437,
+                    91
                 ]
             }
         },
@@ -3454,8 +3454,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    539,
-                    167
+                    437,
+                    97
                 ]
             }
         },
@@ -3475,8 +3475,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    539,
-                    165
+                    437,
+                    95
                 ]
             }
         },
@@ -3496,8 +3496,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    539,
-                    164
+                    437,
+                    94
                 ]
             }
         },
@@ -3517,8 +3517,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    520,
-                    139
+                    418,
+                    69
                 ]
             }
         },
@@ -3538,8 +3538,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    535,
-                    151
+                    433,
+                    81
                 ]
             }
         },
@@ -3559,8 +3559,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    528,
-                    152
+                    426,
+                    82
                 ]
             }
         },
@@ -3580,8 +3580,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    528,
-                    149
+                    426,
+                    79
                 ]
             }
         },
@@ -3601,8 +3601,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    528,
-                    144
+                    426,
+                    74
                 ]
             }
         },
@@ -3622,8 +3622,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    529,
-                    144
+                    427,
+                    74
                 ]
             }
         },
@@ -3643,8 +3643,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    530,
-                    144
+                    428,
+                    74
                 ]
             }
         },
@@ -3664,8 +3664,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    531,
-                    144
+                    429,
+                    74
                 ]
             }
         },
@@ -3685,8 +3685,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    533,
-                    144
+                    431,
+                    74
                 ]
             }
         },
@@ -3706,8 +3706,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    533,
-                    145
+                    431,
+                    75
                 ]
             }
         },
@@ -3727,8 +3727,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    533,
-                    146
+                    431,
+                    76
                 ]
             }
         },
@@ -3748,8 +3748,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    533,
-                    147
+                    431,
+                    77
                 ]
             }
         },
@@ -3769,8 +3769,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    529,
-                    155
+                    427,
+                    85
                 ]
             }
         },
@@ -3790,8 +3790,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    530,
-                    155
+                    428,
+                    85
                 ]
             }
         },
@@ -3811,8 +3811,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    531,
-                    155
+                    429,
+                    85
                 ]
             }
         },
@@ -3832,8 +3832,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    532,
-                    155
+                    430,
+                    85
                 ]
             }
         },
@@ -3853,8 +3853,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    533,
-                    155
+                    431,
+                    85
                 ]
             }
         },
@@ -3874,8 +3874,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    534,
-                    155
+                    432,
+                    85
                 ]
             }
         },
@@ -3896,8 +3896,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    516,
-                    135
+                    414,
+                    65
                 ]
             }
         },
@@ -3918,8 +3918,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    515,
-                    132
+                    413,
+                    62
                 ]
             }
         },
@@ -3940,8 +3940,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    516,
-                    127
+                    414,
+                    57
                 ]
             }
         },
@@ -3962,8 +3962,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    515,
-                    134
+                    413,
+                    64
                 ]
             }
         },
@@ -3984,8 +3984,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    508,
-                    130
+                    406,
+                    60
                 ]
             }
         },
@@ -4005,8 +4005,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    506,
-                    133
+                    404,
+                    63
                 ]
             }
         },
@@ -4027,8 +4027,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    508,
-                    127
+                    406,
+                    57
                 ]
             }
         },
@@ -4048,8 +4048,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    506,
-                    126
+                    404,
+                    56
                 ]
             }
         },
@@ -4069,8 +4069,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    504,
-                    126
+                    402,
+                    56
                 ]
             }
         },
@@ -4091,8 +4091,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    505,
-                    126
+                    403,
+                    56
                 ]
             }
         },
@@ -4112,8 +4112,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    484,
-                    129
+                    382,
+                    59
                 ]
             }
         },
@@ -4134,8 +4134,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    485,
-                    129
+                    383,
+                    59
                 ]
             }
         },
@@ -4156,8 +4156,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    487,
-                    128
+                    385,
+                    58
                 ]
             }
         },
@@ -4177,8 +4177,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    481,
-                    127
+                    379,
+                    57
                 ]
             }
         },
@@ -4198,8 +4198,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    478,
-                    127
+                    376,
+                    57
                 ]
             }
         },
@@ -4219,8 +4219,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    477,
-                    126
+                    375,
+                    56
                 ]
             }
         },
@@ -4240,8 +4240,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    477,
-                    123
+                    375,
+                    53
                 ]
             }
         },
@@ -4261,8 +4261,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    480,
-                    122
+                    378,
+                    52
                 ]
             }
         },
@@ -4282,8 +4282,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    480,
-                    130
+                    378,
+                    60
                 ]
             }
         },
@@ -4303,8 +4303,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    479,
-                    130
+                    377,
+                    60
                 ]
             }
         },
@@ -4324,8 +4324,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    490,
-                    139
+                    388,
+                    69
                 ]
             }
         },
@@ -4345,8 +4345,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    493,
-                    140
+                    391,
+                    70
                 ]
             }
         },
@@ -4366,8 +4366,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    492,
-                    112
+                    390,
+                    42
                 ]
             }
         },
@@ -4388,8 +4388,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    478,
-                    112
+                    376,
+                    42
                 ]
             }
         },
@@ -4409,8 +4409,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    470,
-                    112
+                    368,
+                    42
                 ]
             }
         },
@@ -4430,8 +4430,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    462,
-                    112
+                    360,
+                    42
                 ]
             }
         },
@@ -4451,8 +4451,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    467,
-                    131
+                    365,
+                    61
                 ]
             }
         },
@@ -4473,8 +4473,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    467,
-                    127
+                    365,
+                    57
                 ]
             }
         },
@@ -4495,8 +4495,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    463,
-                    127
+                    361,
+                    57
                 ]
             }
         },
@@ -4517,8 +4517,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    465,
-                    130
+                    363,
+                    60
                 ]
             }
         },
@@ -4539,8 +4539,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    468,
-                    103
+                    366,
+                    33
                 ]
             }
         },
@@ -4560,8 +4560,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    465,
-                    102
+                    363,
+                    32
                 ]
             }
         },
@@ -4581,8 +4581,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    466,
-                    102
+                    364,
+                    32
                 ]
             }
         },
@@ -4602,8 +4602,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    467,
-                    102
+                    365,
+                    32
                 ]
             }
         },
@@ -4624,8 +4624,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    460,
-                    97
+                    358,
+                    27
                 ]
             }
         },
@@ -4646,8 +4646,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    459,
-                    102
+                    357,
+                    32
                 ]
             }
         },
@@ -4667,8 +4667,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    462,
-                    108
+                    360,
+                    38
                 ]
             }
         },
@@ -4688,8 +4688,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    462,
-                    102
+                    360,
+                    32
                 ]
             }
         },
@@ -4709,8 +4709,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    462,
-                    103
+                    360,
+                    33
                 ]
             }
         },
@@ -4730,8 +4730,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    459,
-                    108
+                    357,
+                    38
                 ]
             }
         },
@@ -4751,8 +4751,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    479,
-                    105
+                    377,
+                    35
                 ]
             }
         },
@@ -4773,8 +4773,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    469,
-                    92
+                    367,
+                    22
                 ]
             }
         },
@@ -4795,8 +4795,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    470,
-                    92
+                    368,
+                    22
                 ]
             }
         },
@@ -4817,8 +4817,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    477,
-                    99
+                    375,
+                    29
                 ]
             }
         },
@@ -4838,8 +4838,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    474,
-                    97
+                    372,
+                    27
                 ]
             }
         },
@@ -4859,8 +4859,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    479,
-                    99
+                    377,
+                    29
                 ]
             }
         },
@@ -4880,8 +4880,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    479,
-                    98
+                    377,
+                    28
                 ]
             }
         },
@@ -4901,8 +4901,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    479,
-                    97
+                    377,
+                    27
                 ]
             }
         },
@@ -4922,8 +4922,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    474,
-                    94
+                    372,
+                    24
                 ]
             }
         },
@@ -4943,8 +4943,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    474,
-                    93
+                    372,
+                    23
                 ]
             }
         },
@@ -4964,8 +4964,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    477,
-                    91
+                    375,
+                    21
                 ]
             }
         },
@@ -4985,8 +4985,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    477,
-                    92
+                    375,
+                    22
                 ]
             }
         },
@@ -5006,8 +5006,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    477,
-                    93
+                    375,
+                    23
                 ]
             }
         },
@@ -5027,8 +5027,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    477,
-                    95
+                    375,
+                    25
                 ]
             }
         },
@@ -5048,8 +5048,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    474,
-                    90
+                    372,
+                    20
                 ]
             }
         },
@@ -5069,8 +5069,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    475,
-                    90
+                    373,
+                    20
                 ]
             }
         },
@@ -5090,8 +5090,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    452,
-                    117
+                    350,
+                    47
                 ]
             }
         },
@@ -5112,8 +5112,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    448,
-                    109
+                    346,
+                    39
                 ]
             }
         },
@@ -5133,8 +5133,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    453,
-                    106
+                    351,
+                    36
                 ]
             }
         },
@@ -5155,8 +5155,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    452,
-                    104
+                    350,
+                    34
                 ]
             }
         },
@@ -5177,8 +5177,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    506,
-                    118
+                    404,
+                    48
                 ]
             }
         },
@@ -5198,8 +5198,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    511,
-                    111
+                    409,
+                    41
                 ]
             }
         },
@@ -5219,8 +5219,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    519,
-                    109
+                    417,
+                    39
                 ]
             }
         },
@@ -5240,8 +5240,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    538,
-                    130
+                    436,
+                    60
                 ]
             }
         },
@@ -5262,8 +5262,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    531,
-                    120
+                    429,
+                    50
                 ]
             }
         },
@@ -5284,8 +5284,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    524,
-                    130
+                    422,
+                    60
                 ]
             }
         },
@@ -5306,8 +5306,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    519,
-                    130
+                    417,
+                    60
                 ]
             }
         },
@@ -5328,8 +5328,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    520,
-                    130
+                    418,
+                    60
                 ]
             }
         },
@@ -5350,8 +5350,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    522,
-                    129
+                    420,
+                    59
                 ]
             }
         },
@@ -5372,8 +5372,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    522,
-                    131
+                    420,
+                    61
                 ]
             }
         },
@@ -5393,8 +5393,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    522,
-                    132
+                    420,
+                    62
                 ]
             }
         },
@@ -5414,8 +5414,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    521,
-                    132
+                    419,
+                    62
                 ]
             }
         },
@@ -5436,8 +5436,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    534,
-                    136
+                    432,
+                    66
                 ]
             }
         },
@@ -5458,8 +5458,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    531,
-                    136
+                    429,
+                    66
                 ]
             }
         },
@@ -5480,8 +5480,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    533,
-                    138
+                    431,
+                    68
                 ]
             }
         },
@@ -5502,8 +5502,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    533,
-                    139
+                    431,
+                    69
                 ]
             }
         },
@@ -5524,8 +5524,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    531,
-                    140
+                    429,
+                    70
                 ]
             }
         },
@@ -5545,8 +5545,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    529,
-                    141
+                    427,
+                    71
                 ]
             }
         },
@@ -5566,8 +5566,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    529,
-                    137
+                    427,
+                    67
                 ]
             }
         },
@@ -5587,8 +5587,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    533,
-                    115
+                    431,
+                    45
                 ]
             }
         },
@@ -5608,8 +5608,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    529,
-                    110
+                    427,
+                    40
                 ]
             }
         },
@@ -5630,8 +5630,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    530,
-                    108
+                    428,
+                    38
                 ]
             }
         },
@@ -5652,8 +5652,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    529,
-                    109
+                    427,
+                    39
                 ]
             }
         },
@@ -5674,8 +5674,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    537,
-                    112
+                    435,
+                    42
                 ]
             }
         },
@@ -5696,8 +5696,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    538,
-                    112
+                    436,
+                    42
                 ]
             }
         },
@@ -5717,8 +5717,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    545,
-                    131
+                    443,
+                    61
                 ]
             }
         },
@@ -5738,8 +5738,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    573,
-                    119
+                    471,
+                    49
                 ]
             }
         },
@@ -5759,8 +5759,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    554,
-                    120
+                    452,
+                    50
                 ]
             }
         },
@@ -5780,8 +5780,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    553,
-                    108
+                    451,
+                    38
                 ]
             }
         },
@@ -5801,8 +5801,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    544,
-                    93
+                    442,
+                    23
                 ]
             }
         },
@@ -5823,8 +5823,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    542,
-                    95
+                    440,
+                    25
                 ]
             }
         },
@@ -5844,8 +5844,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    546,
-                    96
+                    444,
+                    26
                 ]
             }
         },
@@ -5866,8 +5866,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    525,
-                    94
+                    423,
+                    24
                 ]
             }
         },
@@ -5888,8 +5888,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    524,
-                    94
+                    422,
+                    24
                 ]
             }
         },
@@ -5910,8 +5910,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    524,
-                    92
+                    422,
+                    22
                 ]
             }
         },
@@ -5932,8 +5932,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    523,
-                    92
+                    421,
+                    22
                 ]
             }
         },
@@ -5954,8 +5954,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    521,
-                    93
+                    419,
+                    23
                 ]
             }
         },
@@ -5976,8 +5976,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    516,
-                    103
+                    414,
+                    33
                 ]
             }
         },
@@ -5998,8 +5998,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    515,
-                    103
+                    413,
+                    33
                 ]
             }
         },
@@ -6020,8 +6020,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    514,
-                    103
+                    412,
+                    33
                 ]
             }
         },
@@ -6042,8 +6042,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    511,
-                    103
+                    409,
+                    33
                 ]
             }
         },
@@ -6064,8 +6064,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    510,
-                    104
+                    408,
+                    34
                 ]
             }
         },
@@ -6085,8 +6085,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    511,
-                    90
+                    409,
+                    20
                 ]
             }
         },
@@ -6106,8 +6106,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    510,
-                    85
+                    408,
+                    15
                 ]
             }
         },
@@ -6128,8 +6128,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    493,
-                    99
+                    391,
+                    29
                 ]
             }
         },
@@ -6149,8 +6149,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    493,
-                    81
+                    391,
+                    11
                 ]
             }
         },
@@ -6170,8 +6170,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    498,
-                    75
+                    396,
+                    5
                 ]
             }
         },
@@ -6191,8 +6191,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    507,
-                    70
+                    405,
+                    0
                 ]
             }
         },
@@ -6212,8 +6212,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    524,
-                    69
+                    422,
+                    -1
                 ]
             }
         },
@@ -6233,8 +6233,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    517,
-                    61
+                    415,
+                    -9
                 ]
             }
         },
@@ -6254,8 +6254,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    519,
-                    62
+                    417,
+                    -8
                 ]
             }
         },
@@ -6276,8 +6276,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    531,
-                    75
+                    429,
+                    5
                 ]
             }
         },
@@ -6297,8 +6297,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    532,
-                    73
+                    430,
+                    3
                 ]
             }
         },
@@ -6318,8 +6318,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    534,
-                    63
+                    432,
+                    -7
                 ]
             }
         },
@@ -6339,8 +6339,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    538,
-                    61
+                    436,
+                    -9
                 ]
             }
         },
@@ -6360,8 +6360,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    539,
-                    57
+                    437,
+                    -13
                 ]
             }
         },
@@ -6381,8 +6381,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    538,
-                    54
+                    436,
+                    -16
                 ]
             }
         },
@@ -6402,8 +6402,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    532,
-                    54
+                    430,
+                    -16
                 ]
             }
         },
@@ -6423,8 +6423,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    502,
-                    58
+                    400,
+                    -12
                 ]
             }
         },
@@ -6444,8 +6444,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    505,
-                    58
+                    403,
+                    -12
                 ]
             }
         },
@@ -6466,8 +6466,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    506,
-                    59
+                    404,
+                    -11
                 ]
             }
         },
@@ -6488,8 +6488,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    493,
-                    59
+                    391,
+                    -11
                 ]
             }
         },
@@ -6509,8 +6509,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    498,
-                    50
+                    396,
+                    -20
                 ]
             }
         },
@@ -6530,8 +6530,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    488,
-                    48
+                    386,
+                    -22
                 ]
             }
         },
@@ -6551,8 +6551,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    477,
-                    47
+                    375,
+                    -23
                 ]
             }
         },
@@ -6572,8 +6572,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    477,
-                    43
+                    375,
+                    -27
                 ]
             }
         },
@@ -6593,8 +6593,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    479,
-                    42
+                    377,
+                    -28
                 ]
             }
         },
@@ -6614,8 +6614,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    481,
-                    35
+                    379,
+                    -35
                 ]
             }
         },
@@ -6635,8 +6635,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    484,
-                    34
+                    382,
+                    -36
                 ]
             }
         },
@@ -6657,8 +6657,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    496,
-                    29
+                    394,
+                    -41
                 ]
             }
         },
@@ -6679,8 +6679,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    494,
-                    25
+                    392,
+                    -45
                 ]
             }
         },
@@ -6700,8 +6700,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    493,
-                    21
+                    391,
+                    -49
                 ]
             }
         },
@@ -6721,8 +6721,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    494,
-                    20
+                    392,
+                    -50
                 ]
             }
         },
@@ -6742,8 +6742,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    498,
-                    23
+                    396,
+                    -47
                 ]
             }
         },
@@ -6763,8 +6763,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    495,
-                    10
+                    393,
+                    -60
                 ]
             }
         },
@@ -6785,8 +6785,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    505,
-                    54
+                    403,
+                    -16
                 ]
             }
         },
@@ -6807,8 +6807,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    502,
-                    48
+                    400,
+                    -22
                 ]
             }
         },
@@ -6829,8 +6829,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    502,
-                    51
+                    400,
+                    -19
                 ]
             }
         },
@@ -6851,8 +6851,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    508,
-                    48
+                    406,
+                    -22
                 ]
             }
         },
@@ -6873,8 +6873,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    502,
-                    42
+                    400,
+                    -28
                 ]
             }
         },
@@ -6895,8 +6895,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    506,
-                    43
+                    404,
+                    -27
                 ]
             }
         },
@@ -6917,8 +6917,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    504,
-                    43
+                    402,
+                    -27
                 ]
             }
         },
@@ -6938,8 +6938,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    510,
-                    42
+                    408,
+                    -28
                 ]
             }
         },
@@ -6959,8 +6959,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    515,
-                    42
+                    413,
+                    -28
                 ]
             }
         },
@@ -6980,8 +6980,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    516,
-                    44
+                    414,
+                    -26
                 ]
             }
         },
@@ -7001,8 +7001,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    516,
-                    40
+                    414,
+                    -30
                 ]
             }
         },
@@ -7022,8 +7022,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    518,
-                    44
+                    416,
+                    -26
                 ]
             }
         },
@@ -7043,8 +7043,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    522,
-                    44
+                    420,
+                    -26
                 ]
             }
         },
@@ -7064,8 +7064,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    523,
-                    40
+                    421,
+                    -30
                 ]
             }
         },
@@ -7085,8 +7085,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    519,
-                    39
+                    417,
+                    -31
                 ]
             }
         },
@@ -7106,8 +7106,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    516,
-                    34
+                    414,
+                    -36
                 ]
             }
         },
@@ -7127,8 +7127,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    515,
-                    33
+                    413,
+                    -37
                 ]
             }
         },
@@ -7148,8 +7148,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    518,
-                    30
+                    416,
+                    -40
                 ]
             }
         },
@@ -7169,8 +7169,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    524,
-                    34
+                    422,
+                    -36
                 ]
             }
         },
@@ -7190,8 +7190,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    519,
-                    34
+                    417,
+                    -36
                 ]
             }
         },
@@ -7212,8 +7212,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    458,
-                    128
+                    356,
+                    58
                 ]
             }
         },
@@ -7234,8 +7234,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    457,
-                    126
+                    355,
+                    56
                 ]
             }
         },
@@ -7256,8 +7256,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    455,
-                    128
+                    353,
+                    58
                 ]
             }
         },
@@ -7278,8 +7278,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    455,
-                    129
+                    353,
+                    59
                 ]
             }
         },
@@ -7300,8 +7300,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    455,
-                    130
+                    353,
+                    60
                 ]
             }
         },
@@ -7322,8 +7322,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    468,
-                    141
+                    366,
+                    71
                 ]
             }
         },
@@ -7344,8 +7344,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    468,
-                    142
+                    366,
+                    72
                 ]
             }
         },
@@ -7366,8 +7366,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    467,
-                    142
+                    365,
+                    72
                 ]
             }
         },
@@ -7388,8 +7388,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    467,
-                    143
+                    365,
+                    73
                 ]
             }
         },
@@ -7410,8 +7410,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    466,
-                    142
+                    364,
+                    72
                 ]
             }
         },
@@ -7432,8 +7432,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    488,
-                    80
+                    386,
+                    10
                 ]
             }
         },
@@ -7454,8 +7454,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    488,
-                    83
+                    386,
+                    13
                 ]
             }
         },
@@ -7476,8 +7476,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    486,
-                    83
+                    384,
+                    13
                 ]
             }
         },
@@ -7498,8 +7498,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    486,
-                    85
+                    384,
+                    15
                 ]
             }
         },
@@ -7520,8 +7520,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    489,
-                    85
+                    387,
+                    15
                 ]
             }
         },
@@ -7542,8 +7542,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    479,
-                    70
+                    377,
+                    0
                 ]
             }
         },
@@ -7564,8 +7564,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    481,
-                    69
+                    379,
+                    -1
                 ]
             }
         },
@@ -7586,8 +7586,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    483,
-                    69
+                    381,
+                    -1
                 ]
             }
         },
@@ -7608,8 +7608,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    484,
-                    70
+                    382,
+                    0
                 ]
             }
         },
@@ -7630,8 +7630,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    488,
-                    70
+                    386,
+                    0
                 ]
             }
         },
@@ -7651,8 +7651,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    412,
-                    83
+                    310,
+                    13
                 ]
             }
         },
@@ -7672,8 +7672,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    413,
-                    83
+                    311,
+                    13
                 ]
             }
         },
@@ -7693,8 +7693,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    413,
-                    84
+                    311,
+                    14
                 ]
             }
         },
@@ -7714,8 +7714,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    287,
-                    279
+                    185,
+                    209
                 ]
             }
         },
@@ -7735,8 +7735,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    557,
-                    141
+                    455,
+                    71
                 ]
             }
         },
@@ -7756,8 +7756,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    475,
-                    183
+                    373,
+                    113
                 ]
             }
         },
@@ -7778,8 +7778,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    498,
-                    146
+                    396,
+                    76
                 ]
             }
         },
@@ -7800,8 +7800,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    490,
-                    120
+                    388,
+                    50
                 ]
             }
         },
@@ -7821,8 +7821,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    503,
-                    133
+                    401,
+                    63
                 ]
             }
         },
@@ -7842,8 +7842,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    502,
-                    131
+                    400,
+                    61
                 ]
             }
         },
@@ -7863,8 +7863,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    507,
-                    147
+                    405,
+                    77
                 ]
             }
         },
@@ -7885,8 +7885,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    507,
-                    148
+                    405,
+                    78
                 ]
             }
         },
@@ -7901,438 +7901,12 @@
                 ],
                 "classes": [
                     "icon-quest"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    509,
-                    149
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Magical Orb",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-quest"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    509,
-                    154
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Magical Orb",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-quest"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    514,
-                    154
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Magical Orb",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-quest"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    514,
-                    149
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Magical Orb",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-quest"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    510,
-                    150
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Magical Orb",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-quest"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    513,
-                    153
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Magical Orb",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-quest"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    512,
-                    152
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Magical Orb",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-quest"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    511,
-                    151
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Magical Orb",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-quest"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    510,
-                    153
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Magical Orb",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-quest"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    511,
-                    152
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Magical Orb",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-quest"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    512,
-                    151
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Magical Orb",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-quest"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    513,
-                    150
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Magical Orb",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-quest"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    514,
-                    152
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Magical Orb",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-quest"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    512,
-                    149
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Magical Orb",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-quest"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    509,
-                    151
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Shovel",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-item",
-                    "theme-obstacle"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    346,
-                    114
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Shovel",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-item",
-                    "theme-obstacle"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    402,
-                    61
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Shovel",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-item",
-                    "theme-obstacle"
                 ]
             },
             "geometry": {
                 "type": "Point",
                 "coordinates": [
                     407,
-                    113
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Shovel",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-item",
-                    "theme-obstacle"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    525,
-                    56
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Shovel",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-item",
-                    "theme-obstacle"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    498,
-                    32
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Shovel",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-item",
-                    "theme-obstacle"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    404,
                     79
                 ]
             }
@@ -8340,6 +7914,300 @@
         {
             "type": "Feature",
             "properties": {
+                "name": "Magical Orb",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-quest"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    407,
+                    84
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Magical Orb",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-quest"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    412,
+                    84
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Magical Orb",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-quest"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    412,
+                    79
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Magical Orb",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-quest"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    408,
+                    80
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Magical Orb",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-quest"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    411,
+                    83
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Magical Orb",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-quest"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    410,
+                    82
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Magical Orb",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-quest"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    409,
+                    81
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Magical Orb",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-quest"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    408,
+                    83
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Magical Orb",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-quest"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    409,
+                    82
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Magical Orb",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-quest"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    410,
+                    81
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Magical Orb",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-quest"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    411,
+                    80
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Magical Orb",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-quest"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    412,
+                    82
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Magical Orb",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-quest"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    410,
+                    79
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Magical Orb",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-quest"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    407,
+                    81
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "name": "Shovel",
                 "category": "Entity",
                 "size": [
@@ -8354,8 +8222,140 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    17,
-                    85
+                    244,
+                    44
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Shovel",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-item",
+                    "theme-obstacle"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    300,
+                    -9
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Shovel",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-item",
+                    "theme-obstacle"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    305,
+                    43
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Shovel",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-item",
+                    "theme-obstacle"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    423,
+                    -14
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Shovel",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-item",
+                    "theme-obstacle"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    396,
+                    -38
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Shovel",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-item",
+                    "theme-obstacle"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    302,
+                    9
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Shovel",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-item",
+                    "theme-obstacle"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -85,
+                    15
                 ]
             }
         }
