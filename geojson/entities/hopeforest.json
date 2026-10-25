@@ -13746,6 +13746,28 @@
                     90
                 ]
             }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Woodcutter's Bounty Board",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-clipboard",
+                    "theme-woodcutter"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    130,
+                    120
+                ]
+            }
         }
     ]
 }

@@ -1,6 +1,6 @@
 /* Base Image Properties */
 // Cache buster: Needs to be changed every time that the map tiles are updated
-const cache_buster = '60924'
+const cache_buster = '61025'
 // Image dimensions in pixels
 const image_width = 33600
 const image_height = 19056
@@ -27,7 +27,7 @@ const room_overlay_error_url = `https://brightershoreswiki.org/images/Brighter_S
 // When to switch between Room data and Entity data
 const room_entity_zoom_cutoff = 6.5
 // Min and max zoom of the map
-const min_zoom = 0
+const min_zoom = 3
 const max_zoom = 8
 
 /* Tile Hover */
