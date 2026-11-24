@@ -8358,6 +8358,732 @@
                     15
                 ]
             }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Randy",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    464,
+                    37
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Steven",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    465,
+                    36
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Ike Stanners",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    462,
+                    35
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Earh",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    464,
+                    33
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Ung",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    471,
+                    36
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Hecuba",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    470,
+                    35
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Nicolaus",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    470,
+                    33
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Priscilla Hammerstrike",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    472,
+                    30
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Klismos Hammerstrike",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    469,
+                    27
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Mercurius Hammerstrike",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    465,
+                    26
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Ophelia Hammerstrike",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    462,
+                    27
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Marina",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    468,
+                    21
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Coco",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    465,
+                    21
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Rom Harrington",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    460,
+                    17
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Hermar",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    474,
+                    16
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Warden",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    460,
+                    15
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Chado",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    474,
+                    14
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Steven",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    474,
+                    13
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Casper",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    460,
+                    13
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Tonya",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    460,
+                    12
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Cid",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    474,
+                    11
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Candice",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    474,
+                    10
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Rachella",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    460,
+                    10
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Mercurius Hammerstrike",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    461,
+                    9
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Randy",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    460,
+                    8
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Lottie Hammerstrike",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    467,
+                    8
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Marcus Mint",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    473,
+                    6
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Hecuba",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    470,
+                    6
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Fleur",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    469,
+                    6
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Gemma",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    467,
+                    6
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Nicolaus",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    466,
+                    6
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Bladrick",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    464,
+                    6
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Earh",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-merchant"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    462,
+                    6
+                ]
+            }
         }
     ]
 }

@@ -869,6 +869,30 @@
             "type": "Feature",
             "geometry": {
                 "type": "Polygon",
+                "coordinates": [[[466,39],[466,38],[462,38],[462,26],[466,26],[466,25],[469,25],[469,26],[473,26],[473,38],[469,38],[469,39],[466,39]]]
+            },
+            "properties": {
+                "name": "Hammerstrike Lobby",
+                "episode": "Crenopolis",
+                "category": "Room"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [[[466,24],[466,22],[460,22],[460,6],[475,6],[475,22],[469,22],[469,24],[466,24]]]
+            },
+            "properties": {
+                "name": "Hammerstrike Hall",
+                "episode": "Crenopolis",
+                "category": "Room"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
                 "coordinates": [[[466,67],[466,45],[469,45],[469,53],[472,53],[472,55],[469,55],[469,61],[471,61],[471,63],[469,63],[469,67],[466,67]]]
             },
             "properties": {

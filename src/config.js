@@ -1,6 +1,6 @@
 /* Base Image Properties */
 // Cache buster: Needs to be changed every time that the map tiles are updated
-const cache_buster = '61025'
+const cache_buster = '61124'
 // Image dimensions in pixels
 const image_width = 33600
 const image_height = 19056

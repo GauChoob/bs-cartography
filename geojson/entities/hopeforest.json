@@ -9655,8 +9655,8 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    135,
-                    143
+                    131,
+                    146
                 ]
             }
         },
@@ -9785,6 +9785,50 @@
                 "coordinates": [
                     137,
                     140
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Chipper Roberts",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-talk",
+                    "theme-carpenter"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    134,
+                    143
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Carpenter's Bounty Board",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-clipboard",
+                    "theme-carpenter"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    135,
+                    143
                 ]
             }
         },
