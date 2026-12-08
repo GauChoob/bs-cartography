@@ -2757,29 +2757,6 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "James",
-                "link": "Fen_Research#Team%20Members",
-                "category": "Entity",
-                "size": [
-                    1,
-                    1
-                ],
-                "classes": [
-                    "icon-crown",
-                    "shape-circle"
-                ]
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -138,
-                    -28
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
                 "name": "Guard",
                 "link": "Guard (NPC)",
                 "category": "Entity",
@@ -3999,7 +3976,7 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -5,
+                    -6,
                     48
                 ]
             }
@@ -4020,7 +3997,7 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -14,
+                    -10,
                     48
                 ]
             }
@@ -13957,7 +13934,7 @@
                 ],
                 "classes": [
                     "icon-item",
-                    "theme-forager"
+                    "theme-obstacle"
                 ]
             },
             "geometry": {
@@ -14001,7 +13978,7 @@
                 ],
                 "classes": [
                     "icon-item",
-                    "theme-forager"
+                    "theme-obstacle"
                 ]
             },
             "geometry": {
@@ -14045,7 +14022,7 @@
                 ],
                 "classes": [
                     "icon-item",
-                    "theme-forager"
+                    "theme-obstacle"
                 ]
             },
             "geometry": {
@@ -14089,7 +14066,7 @@
                 ],
                 "classes": [
                     "icon-item",
-                    "theme-forager"
+                    "theme-obstacle"
                 ]
             },
             "geometry": {
@@ -14133,7 +14110,7 @@
                 ],
                 "classes": [
                     "icon-item",
-                    "theme-forager"
+                    "theme-obstacle"
                 ]
             },
             "geometry": {
@@ -14155,7 +14132,7 @@
                 ],
                 "classes": [
                     "icon-item",
-                    "theme-forager"
+                    "theme-obstacle"
                 ]
             },
             "geometry": {
@@ -14177,7 +14154,7 @@
                 ],
                 "classes": [
                     "icon-item",
-                    "theme-forager"
+                    "theme-obstacle"
                 ]
             },
             "geometry": {
@@ -23485,6 +23462,678 @@
                 -182,
                 -37
             ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -5,
+                    -3
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3,
+                    10
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    7,
+                    56
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -8,
+                    53
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -5,
+                    57
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -23,
+                    49
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    16,
+                    68
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    14,
+                    78
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    14,
+                    88
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    13,
+                    109
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -17,
+                    112
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -33,
+                    84
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -33,
+                    92
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -53,
+                    90
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -67,
+                    88
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -83,
+                    72
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -90,
+                    55
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -75,
+                    5
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -60,
+                    -9
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -93,
+                    5
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -144,
+                    -19
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -74,
+                    62
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -40,
+                    70
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    54,
+                    91
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    62,
+                    111
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    42,
+                    75
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    38,
+                    73
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    16,
+                    74
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    54,
+                    47
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    51,
+                    60
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    22,
+                    43
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Undecorated Tree",
+                "category": "Entity",
+                "size": [
+                    1,
+                    1
+                ],
+                "classes": [
+                    "icon-spruce"
+                ]
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -4,
+                    34
+                ]
             }
         }
     ]
